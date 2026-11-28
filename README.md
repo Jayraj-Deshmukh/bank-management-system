@@ -22,7 +22,6 @@ A secure, RESTful banking backend built with **Java 21, Spring Boot 3.3.5, and M
 - Role-based authorization for `CUSTOMER` and `ADMIN` users.
 - Secure password hashing using BCrypt.
 - Protected REST endpoints using Spring Security.
-
 ### 🛡️ Security Configuration
 - JWT secret and database credentials are configured through environment variables.
 - Role-based access is enforced at the API endpoint level.
